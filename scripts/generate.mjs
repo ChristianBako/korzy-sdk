@@ -177,7 +177,7 @@ function generateTypeScript() {
   for (const [name, schema] of Object.entries(schemas)) {
     if (name === 'ParcelOptions') {
       lines.push('export interface ParcelOptions {');
-      lines.push('  /** Parcel field groups to return. Adding "owner" doubles the lookup base cost (opt-in per org). */');
+      lines.push('  /** Parcel field groups to return. Adding "owner" doubles the lookup base cost (included on paid plans). */');
       lines.push('  fields?: (ParcelFieldGroup | (string & {}))[];');
       lines.push('  /** Additional parcel attachments: "shape" (free) and "terrain" (+2 credits). */');
       lines.push('  include?: ParcelInclude[];');

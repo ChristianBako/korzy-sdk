@@ -140,7 +140,7 @@ export interface NearOptions {
 }
 
 export interface ParcelOptions {
-  /** Parcel field groups to return. Adding "owner" doubles the lookup base cost (opt-in per org). */
+  /** Parcel field groups to return. Adding "owner" doubles the lookup base cost (included on paid plans). */
   fields?: (ParcelFieldGroup | (string & {}))[];
   /** Additional parcel attachments: "shape" (free) and "terrain" (+2 credits). */
   include?: ParcelInclude[];

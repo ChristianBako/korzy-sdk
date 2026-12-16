@@ -188,7 +188,7 @@ Korzy ships a hosted **Streamable HTTP MCP server** at `https://api.korzy.co/mcp
 | 01 | [Data Center Site Screening](mcp-examples/recipes/01-data-center-site-screening.md) | `batch` · `parcel`, `zoning`, `flood_zone`, `water_service`, `sewer_service`, `datacenters`, `substations`, `transmission_lines`, `power_plants`, `grid_capacity` |
 | 02 | [Commercial Parcel, Zoning & Flood Diligence](mcp-examples/recipes/02-commercial-parcel-zoning-flood.md) | `lookup` · `parcel` (`shape`, `terrain`), `zoning`, `flood_zone`, `wetlands`, `superfund_sites`, `brownfields`, `overlap.acres` / `at_basis` |
 | 03 | [Solar & Battery Storage Substation Proximity](mcp-examples/recipes/03-solar-battery-substation-proximity.md) | `lookup` + `get_record` · `substations`, `transmission_lines`, `grid_capacity`, `power_plants`, `protected_areas`, `critical_habitat`, `roads` |
-| 04 | [Property Owner & Sale History Lookup](mcp-examples/recipes/04-property-owner-and-sale-lookup.md) | `batch` · `parcel.fields` with `sale`, `value`, and opt-in `owner` (`2×` base credits) |
+| 04 | [Property Owner & Sale History Lookup](mcp-examples/recipes/04-property-owner-and-sale-lookup.md) | `batch` · `parcel.fields` with `sale`, `value`, and `owner` (paid plans, `2×` base credits) |
 | 05 | [Provenance & Missing-Data Verification](mcp-examples/recipes/05-provenance-and-missing-data-verification.md) | `list_layers` + `support_request` · `coverage` (`unknown` vs `not_covered` vs empty national), `as_of`, auto-refunds |
 
 ---
@@ -199,7 +199,7 @@ Browse full schemas, coverage notes, and live examples at [korzy.co/datasets/](h
 
 | Group | Layer IDs |
 |---|---|
-| **Parcels (1)** | `parcel` (included in base lookup; optional `shape` free, `terrain` +2 credits, opt-in `owner` field group 2× base) |
+| **Parcels (1)** | `parcel` (included in base lookup; optional `shape` free, `terrain` +2 credits, `owner` field group on paid plans 2× base) |
 | **Addresses (1)** | `addresses` (reverse geocode) |
 | **Jurisdictions (14)** | `state`, `county`, `county_subdivision`, `place`, `metro_area`, `tribal_area`, `congressional_district`, `state_legislative_upper`, `state_legislative_lower`, `school_district`, `zcta`, `tract`, `block_group`, `zoning` |
 | **Hazards & Protected Land (5)** | `flood_zone`, `wetlands`, `protected_areas`, `critical_habitat`, `air_quality_areas` |
@@ -214,7 +214,7 @@ Browse full schemas, coverage notes, and live examples at [korzy.co/datasets/](h
 | Operation | Cost |
 |---|---|
 | `GET /v1/layers` (`list_layers`) & `POST /v1/support` (`support_request`) | **Free** |
-| `POST /v1/lookup` base (address geocode + parcels at point) | **1 credit** (`2 credits` with opt-in `owner` field group) |
+| `POST /v1/lookup` base (address geocode + parcels at point) | **1 credit** (`2 credits` with `owner` field group on paid plans) |
 | Each additional layer under `at` or `near` | **+1 credit** (auto-refunded if `not_covered` or `unavailable`) |
 | Parcel `terrain` include (`shape` is free) | **+2 credits** |
 | `POST /v1/batch` (up to 25 addresses, points, or `korzy_id`s) | Sum of items (failed items auto-refunded) |

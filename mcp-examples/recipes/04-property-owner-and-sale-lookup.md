@@ -2,7 +2,7 @@
 
 Look up parcel ownership (`owner_name`, `owner_name_additional`, `owner_mailing_address`, `owner_type`), last sale date/amount/deed document, and tax valuation across one or up to 25 properties.
 
-> **Opt-in & credit note:** The `owner` field group is opt-in per organization and doubles the lookup base cost (`2 credits` instead of `1 credit` per item). If your organization does not have owner fields enabled, Korzy returns HTTP `403` (`owner_data_unavailable`) and charges `0 credits`. Neither `get_record` nor `POST /v1/ask` ever returns owner fields.
+> **Paid-plan & credit note:** The `owner` field group is included on any paid Korzy plan and sets the lookup base cost to `2 credits` instead of `1 credit` per item. Free accounts requesting `owner` receive HTTP `403` (`owner_data_unavailable`) at `0 credits`. Neither `get_record` nor `POST /v1/ask` ever returns owner fields.
 
 ## Prompt to Give Your Agent
 
