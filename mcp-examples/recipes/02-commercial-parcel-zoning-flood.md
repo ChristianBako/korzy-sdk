@@ -1,6 +1,6 @@
 # Recipe 02: Commercial Parcel, Zoning, Terrain & Flood Diligence
 
-Run Phase I-style preliminary due diligence on a U.S. property: tax parcel record, assessed/market value, last sale, zoning district, FEMA flood overlap, wetlands, nearby EPA Superfund & brownfields, water/sewer service, and parcel terrain slope/elevation.
+Run Phase I-style preliminary due diligence on a U.S. property: tax parcel record, assessed/market value, last sale, zoning district, flood hazard overlap, wetlands, nearby Superfund & brownfield sites, water/sewer service, and parcel terrain slope/elevation.
 
 ## Prompt to Give Your Agent
 
@@ -9,7 +9,7 @@ Run Phase I-style preliminary due diligence on a U.S. property: tax parcel recor
 > - Parcel ID, acreage, land use, building square footage, year built, assessed value, and last sale
 > - Parcel terrain elevation/slope summary
 > - Zoning code and description (noting parcel-level vs. zoning-layer agreement)
-> - FEMA flood zone (`sfha`, `base_flood_elevation`, and exact parcel `overlap.acres` / `overlap.share`)
+> - Flood zone (`sfha`, `base_flood_elevation`, and exact parcel `overlap.acres` / `overlap.share`)
 > - Wetlands, water service, sewer service, and any Superfund or brownfield sites within 5 km
 > - Cite record IDs and `as_of` dates for every fact.
 

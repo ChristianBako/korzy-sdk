@@ -9,7 +9,7 @@
 
 # Korzy SDK & MCP Examples
 
-Official zero-dependency **TypeScript & Python starter SDKs** and **MCP server examples** for [Korzy](https://korzy.co) — the U.S. parcel data API, property data API, zoning API, FEMA flood zone API, and hosted GIS MCP server (**161M+ U.S. parcels across 48 spatial layers**, every record returned with explicit source provenance and `as_of` dates).
+Official zero-dependency **TypeScript & Python starter SDKs** and **MCP server examples** for [Korzy](https://korzy.co) — the U.S. parcel data API, property data API, zoning API, flood zone API, and hosted GIS MCP server (**161M+ U.S. parcels across 48 spatial layers**, every record returned with explicit provenance and `as_of` dates).
 
 Built for real estate, energy, land-development, and data-center teams — and for developers building geospatial AI agents who want a transparent, self-serve alternative to legacy enterprise providers like Regrid, ATTOM, and LightBox.
 
@@ -69,7 +69,7 @@ const korzy = new KorzyClient(); // reads KORZY_API_KEY from process.env
 // 1. Free layer catalog (0 credits)
 const catalog = await korzy.getLayers();
 
-// 2. Parcel + zoning + FEMA flood zone + nearby substations
+// 2. Parcel + zoning + flood zone + nearby substations
 const site = await korzy.lookup({
   address: '714 Mordecai Towne Pl, Raleigh, NC',
   at: ['parcel', 'zoning', 'flood_zone', 'water_service', 'sewer_service'],
@@ -129,7 +129,7 @@ with KorzyClient() as client:  # reads KORZY_API_KEY from env
     # 1. Free layer catalog (0 credits)
     catalog = client.get_layers()
 
-    # 2. Parcel + zoning + FEMA flood zone + nearby substations
+    # 2. Parcel + zoning + flood zone + nearby substations
     site = client.lookup(
         address="714 Mordecai Towne Pl, Raleigh, NC",
         at=["parcel", "zoning", "flood_zone", "water_service", "sewer_service"],

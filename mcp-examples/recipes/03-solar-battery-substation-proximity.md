@@ -1,6 +1,6 @@
 # Recipe 03: Solar & Battery Storage (BESS) Substation Proximity
 
-Evaluate a rural land parcel for utility-scale solar or battery energy storage (BESS) siting: substation and high-voltage transmission distance, existing power plants, protected lands, USFWS critical habitat, wetlands, flood zones, road access, and terrain slope.
+Evaluate a rural land parcel for utility-scale solar or battery energy storage (BESS) siting: substation and high-voltage transmission distance, existing power plants, protected lands, critical habitat, wetlands, flood zones, road access, and terrain slope.
 
 ## Prompt to Give Your Agent
 

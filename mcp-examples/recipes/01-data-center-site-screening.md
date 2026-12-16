@@ -8,7 +8,7 @@ Screen one or up to 25 candidate U.S. parcels for power proximity, existing hype
 > 1. Ashburn, VA (`39.0438, -77.4874`)
 > 2. 714 Mordecai Towne Pl, Raleigh, NC
 >
-> For each site, check parcel acreage, county, zoning, FEMA flood zone, wetlands, public water and sewer service, and nearby substations, transmission lines, power plants, grid capacity, and existing data centers within 15 km. Show exact `distance_km`, `as_of` dates, and flag any layer reported in `coverage` as `unknown` or `not_covered` instead of assuming absence.
+> For each site, check parcel acreage, county, zoning, flood zone, wetlands, public water and sewer service, and nearby substations, transmission lines, power plants, grid capacity, and existing data centers within 15 km. Show exact `distance_km`, `as_of` dates, and flag any layer reported in `coverage` as `unknown` or `not_covered` instead of assuming absence.
 
 ## Exact MCP Tool Call (`batch`)
 
