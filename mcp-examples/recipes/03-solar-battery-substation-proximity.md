@@ -9,7 +9,7 @@ Evaluate a rural land parcel for utility-scale solar or battery energy storage (
 > 2. Fetch the full record (`get_record`) for the nearest substation and nearest power plant so I can inspect full capacity/voltage fields and GeoJSON geometry.
 > 3. Summarize interconnection proximity, environmental fatal flaws, and data `as_of` dates.
 
-## Step 1 — `lookup`
+## Step 1: `lookup`
 
 ```json
 {
@@ -39,7 +39,7 @@ Evaluate a rural land parcel for utility-scale solar or battery energy storage (
 }
 ```
 
-## Step 2 — `get_record` on Nearest Infrastructure (`1 credit` each)
+## Step 2: `get_record` on Nearest Infrastructure (`1 credit` each)
 
 Use the `id` returned in `near.power_plants.items[0].id` or `near.substations.items[0].id`:
 

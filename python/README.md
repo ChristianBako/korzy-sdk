@@ -2,7 +2,7 @@
 
 Zero-dependency typed Python client (`>=3.10`) for the [Korzy API](https://korzy.co/docs/), with types and layer constants generated directly from [`openapi/openapi.json`](../openapi/openapi.json).
 
-- Pure standard library (`urllib.request`) — zero external runtime dependencies
+- Pure standard library (`urllib.request`): zero external runtime dependencies
 - Covers every `/v1` route (`get_layers`, `lookup`, `batch`, `get_record`, `ask`, `ask_stream`, `submit_support`) plus `geocode` and `reverse_geocode`
 - Typed `KorzyError` with `status`, `code`, `detail`, `request_id`, `retry_after`, and `resets_at`
 - Automatic retries with exponential backoff and `Retry-After` handling on transient `429`/`5xx` errors

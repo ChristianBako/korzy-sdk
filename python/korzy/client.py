@@ -135,7 +135,7 @@ class KorzyClient:
         return None
 
     def get_layers(self) -> LayersResponse:
-        """GET /v1/layers — Free catalog of all 48 layers, parcel field groups, credits, and as-of dates."""
+        """GET /v1/layers: Free catalog of all 48 layers, parcel field groups, credits, and as-of dates."""
         return self._request_json("GET", "/v1/layers")
 
     def lookup(
@@ -147,7 +147,7 @@ class KorzyClient:
         near: Mapping[str, NearOptions] | None = None,
         parcel: ParcelOptions | None = None,
     ) -> LookupResponse:
-        """POST /v1/lookup — Features containing a point (or on its parcel) and nearest features around it."""
+        """POST /v1/lookup: Features containing a point (or on its parcel) and nearest features around it."""
         payload: dict[str, Any] = {}
         if address is not None:
             payload["address"] = address
@@ -189,7 +189,7 @@ class KorzyClient:
         near: Mapping[str, NearOptions] | None = None,
         parcel: ParcelOptions | None = None,
     ) -> BatchResponse:
-        """POST /v1/batch — Same lookup for 1 to 25 addresses, points, or parcel korzy_ids."""
+        """POST /v1/batch: Same lookup for 1 to 25 addresses, points, or parcel korzy_ids."""
         payload: dict[str, Any] = {"items": [dict(item) for item in items]}
         if at is not None:
             payload["at"] = at if isinstance(at, str) else list(at)
@@ -200,7 +200,7 @@ class KorzyClient:
         return self._request_json("POST", "/v1/batch", payload)
 
     def get_record(self, record_id: str) -> RecordResponse:
-        """GET /v1/records/{id} — Full properties and WGS 84 GeoJSON geometry for one feature ID."""
+        """GET /v1/records/{id}: Full properties and WGS 84 GeoJSON geometry for one feature ID."""
         if not record_id or not record_id.strip():
             raise KorzyError(
                 status=422,
@@ -217,7 +217,7 @@ class KorzyClient:
         address: str | None = None,
         point: Point | None = None,
     ) -> AskResponse:
-        """POST /v1/ask — Cited natural-language answer about one address or point (10 credits)."""
+        """POST /v1/ask: Cited natural-language answer about one address or point (10 credits)."""
         payload: dict[str, Any] = {"question": question}
         if address is not None:
             payload["address"] = address
@@ -232,7 +232,7 @@ class KorzyClient:
         address: str | None = None,
         point: Point | None = None,
     ) -> Iterator[AskStreamEvent]:
-        """POST /v1/ask/stream — Yields start, step, delta, done, and error SSE events."""
+        """POST /v1/ask/stream: Yields start, step, delta, done, and error SSE events."""
         payload: dict[str, Any] = {"question": question}
         if address is not None:
             payload["address"] = address
@@ -267,7 +267,7 @@ class KorzyClient:
         *,
         context: SupportContext | None = None,
     ) -> SupportResponse:
-        """POST /v1/support — Report missing/wrong data, request a feature, or report a bug (Free)."""
+        """POST /v1/support: Report missing/wrong data, request a feature, or report a bug (Free)."""
         payload: dict[str, Any] = {"type": type, "message": message}
         if context is not None:
             payload["context"] = dict(context)

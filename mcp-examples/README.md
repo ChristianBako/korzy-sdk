@@ -137,7 +137,7 @@ Import [`configs/n8n-mcp-workflow.json`](configs/n8n-mcp-workflow.json) into n8n
 
 ### Autonomous Agent Key Onboarding (`auth.md`)
 
-Building an agent in an environment without interactive OAuth? Point your agent to [`https://korzy.co/auth.md`](https://korzy.co/auth.md) — it implements a device-approval flow where the user approves a one-time code in their browser and the agent receives an API key scoped to `api:read mcp:read`.
+Building an agent in an environment without interactive OAuth? Point your agent to [`https://korzy.co/auth.md`](https://korzy.co/auth.md): it implements a device-approval flow where the user approves a one-time code in their browser and the agent receives an API key scoped to `api:read mcp:read`.
 
 ---
 
@@ -161,11 +161,11 @@ Korzy's MCP server exposes 5 tools that run the exact same operations and credit
 
 Ready-to-run prompts and exact MCP tool payloads for real-world land, real estate, and energy workflows:
 
-1. [**Data Center Site Screening**](recipes/01-data-center-site-screening.md) — Batch screen candidate sites for substations, transmission lines, grid capacity, existing data centers, water/sewer, zoning, and flood zones.
-2. [**Commercial Parcel, Zoning, Terrain & Flood Diligence**](recipes/02-commercial-parcel-zoning-flood.md) — Full parcel profile with parcel-shape overlap (`overlap.acres`, `overlap.share`), terrain slope, cleanup/brownfield sites, and utilities.
-3. [**Solar & Battery Storage (BESS) Substation Proximity**](recipes/03-solar-battery-substation-proximity.md) — Siting screen for substations, high-voltage lines, protected areas, critical habitat, and full GeoJSON retrieval via `get_record`.
-4. [**Property Owner & Sale History Lookup**](recipes/04-property-owner-and-sale-lookup.md) — Owner names, mailing addresses, deed sales, and `korzy_id` batching (included on paid plans).
-5. [**Provenance & Missing-Data Verification**](recipes/05-provenance-and-missing-data-verification.md) — Prevent geospatial AI hallucinations by separating confirmed empty national layers from `unknown` / `not_covered` partial layers, citing `as_of` dates, and filing free data tickets.
+1. [**Data Center Site Screening**](recipes/01-data-center-site-screening.md): Batch screen candidate sites for substations, transmission lines, grid capacity, existing data centers, water/sewer, zoning, and flood zones.
+2. [**Commercial Parcel, Zoning, Terrain & Flood Diligence**](recipes/02-commercial-parcel-zoning-flood.md): Full parcel profile with parcel-shape overlap (`overlap.acres`, `overlap.share`), terrain slope, cleanup/brownfield sites, and utilities.
+3. [**Solar & Battery Storage (BESS) Substation Proximity**](recipes/03-solar-battery-substation-proximity.md): Siting screen for substations, high-voltage lines, protected areas, critical habitat, and full GeoJSON retrieval via `get_record`.
+4. [**Property Owner & Sale History Lookup**](recipes/04-property-owner-and-sale-lookup.md): Owner names, mailing addresses, deed sales, and `korzy_id` batching (included on paid plans).
+5. [**Provenance & Missing-Data Verification**](recipes/05-provenance-and-missing-data-verification.md): Prevent geospatial AI hallucinations by separating confirmed empty national layers from `unknown` / `not_covered` partial layers, citing `as_of` dates, and filing free data tickets.
 
 ---
 

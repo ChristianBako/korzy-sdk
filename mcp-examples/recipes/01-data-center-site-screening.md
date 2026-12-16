@@ -53,4 +53,4 @@ Screen one or up to 25 candidate U.S. parcels for power proximity, existing hype
 - `at.flood_zone` and `at.wetlands`: check `overlap.acres` and `overlap.share` (Korzy evaluates hazards against the full parcel polygon, not just the point!)
 - `near.substations.items[0].distance_km` and `near.transmission_lines.items[0].props` (voltage class, owner, status)
 - `near.datacenters.items`: operator, status (`operating`, `under_construction`, `planned`), and `as_of`
-- `coverage`: e.g., if `grid_capacity` has `status: "unknown"`, no utility hosting-capacity map covers that point — do not assume zero capacity.
+- `coverage`: e.g., if `grid_capacity` has `status: "unknown"`, no utility hosting-capacity map covers that point: do not assume zero capacity.

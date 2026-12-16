@@ -56,4 +56,4 @@ Run Phase I-style preliminary due diligence on a U.S. property: tax parcel recor
 When `parcel` is requested and found, Korzy evaluates area layers like `flood_zone`, `wetlands`, `zoning`, `water_service`, and `sewer_service` against the **entire parcel boundary**, not just the geocoded pin. Inspect:
 
 - `at_basis.<layer>.basis`: `"parcel"` (with total `count` and `overlap_acres`) vs. `"point"` (with `reason`)
-- Each feature's `at_point` (`true`/`false`) and `overlap` (`acres`, `share`) — catching floodway or wetland encroachments along the edge of a parcel even when the building footprint sits in Zone X.
+- Each feature's `at_point` (`true`/`false`) and `overlap` (`acres`, `share`): catching floodway or wetland encroachments along the edge of a parcel even when the building footprint sits in Zone X.

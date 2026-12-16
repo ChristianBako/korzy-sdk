@@ -147,14 +147,14 @@ export class KorzyClient {
   }
 
   /**
-   * `GET /v1/layers` — Free catalog of all 48 layers, parcel field groups, includes, credits, and as-of dates.
+   * `GET /v1/layers`: Free catalog of all 48 layers, parcel field groups, includes, credits, and as-of dates.
    */
   async getLayers(options?: RequestOptions): Promise<LayersResponse> {
     return this.requestJson<LayersResponse>('GET', '/v1/layers', undefined, options);
   }
 
   /**
-   * `POST /v1/lookup` — Features at an address or point (or overlapping its parcel) and nearest features around it.
+   * `POST /v1/lookup`: Features at an address or point (or overlapping its parcel) and nearest features around it.
    */
   async lookup(input: LookupInput, options?: RequestOptions): Promise<LookupResponse> {
     return this.requestJson<LookupResponse>('POST', '/v1/lookup', input, options);
@@ -179,14 +179,14 @@ export class KorzyClient {
   }
 
   /**
-   * `POST /v1/batch` — Same lookup across 1 to 25 addresses, points, or parcel `korzy_id`s in one request.
+   * `POST /v1/batch`: Same lookup across 1 to 25 addresses, points, or parcel `korzy_id`s in one request.
    */
   async batch(input: BatchInput, options?: RequestOptions): Promise<BatchResponse> {
     return this.requestJson<BatchResponse>('POST', '/v1/batch', input, options);
   }
 
   /**
-   * `GET /v1/records/{id}` — Full properties and WGS 84 GeoJSON geometry for one feature ID (`<layer>:<record id>`).
+   * `GET /v1/records/{id}`: Full properties and WGS 84 GeoJSON geometry for one feature ID (`<layer>:<record id>`).
    */
   async getRecord(id: string, options?: RequestOptions): Promise<RecordResponse> {
     if (!id || !id.trim()) {
@@ -200,14 +200,14 @@ export class KorzyClient {
   }
 
   /**
-   * `POST /v1/ask` — Cited natural-language answer about one address or point (10 credits; never uses owner fields).
+   * `POST /v1/ask`: Cited natural-language answer about one address or point (10 credits; never uses owner fields).
    */
   async ask(input: AskInput, options?: RequestOptions): Promise<AskResponse> {
     return this.requestJson<AskResponse>('POST', '/v1/ask', input, options);
   }
 
   /**
-   * `POST /v1/ask/stream` — Streams `start`, `step`, `delta`, `done`, and `error` SSE events as the answer is written.
+   * `POST /v1/ask/stream`: Streams `start`, `step`, `delta`, `done`, and `error` SSE events as the answer is written.
    */
   async *askStream(input: AskInput, options?: RequestOptions): AsyncGenerator<AskStreamEvent, void, void> {
     const response = await this.executeFetch(
@@ -255,7 +255,7 @@ export class KorzyClient {
   }
 
   /**
-   * `POST /v1/support` — Report missing/wrong data, request a feature, or report a bug (Free).
+   * `POST /v1/support`: Report missing/wrong data, request a feature, or report a bug (Free).
    */
   async submitSupport(input: SupportInput, options?: RequestOptions): Promise<SupportResponse> {
     return this.requestJson<SupportResponse>('POST', '/v1/support', input, options);

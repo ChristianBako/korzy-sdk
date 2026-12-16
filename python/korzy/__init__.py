@@ -1,4 +1,4 @@
-"""Korzy Python SDK — typed client for U.S. parcels, zoning, flood, power, and infrastructure."""
+"""Korzy Python SDK: typed client for U.S. parcels, zoning, flood, power, and infrastructure."""
 
 from ._generated import (
     BATCH_MAX_ITEMS,

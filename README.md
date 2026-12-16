@@ -9,9 +9,9 @@
 
 # Korzy SDK & MCP Examples
 
-Official zero-dependency **TypeScript & Python starter SDKs** and **MCP server examples** for [Korzy](https://korzy.co) — the U.S. parcel data API, property data API, zoning API, flood zone API, and hosted GIS MCP server (**161M+ U.S. parcels across 48 spatial layers**, every record returned with explicit provenance and `as_of` dates).
+Official zero-dependency **TypeScript & Python starter SDKs** and **MCP server examples** for [Korzy](https://korzy.co): the U.S. parcel data API, property data API, zoning API, flood zone API, and hosted GIS MCP server (**161M+ U.S. parcels across 48 spatial layers**, every record returned with explicit provenance and `as_of` dates).
 
-Built for real estate, energy, land-development, and data-center teams — and for developers building geospatial AI agents who want a transparent, self-serve alternative to legacy enterprise providers like Regrid, ATTOM, and LightBox.
+Built for real estate, energy, land-development, and data-center teams: and for developers building geospatial AI agents who want a transparent, self-serve alternative to legacy enterprise providers like Regrid, ATTOM, and LightBox.
 
 - **Free starter tier:** **56 starter credits**, no credit card required -> [Sign up at app.korzy.co/auth/signup](https://app.korzy.co/auth/signup)
 - **REST API base URL:** `https://api.korzy.co/v1` ([OpenAPI 3.1 spec](openapi/openapi.json) · [live spec](https://korzy.co/openapi.json))
@@ -25,8 +25,8 @@ Built for real estate, energy, land-development, and data-center teams — and f
 
 Every Korzy lookup answers two spatial questions for a U.S. street address or WGS 84 coordinate pair:
 
-- **`at`** — layers whose features contain the point (or, when `parcel` is requested, overlap the **entire parcel boundary** with exact `overlap.acres` and `overlap.share`)
-- **`near`** — nearest infrastructure, hazard, or market features within a radius, ordered by exact `distance_km`
+- **`at`**: layers whose features contain the point (or, when `parcel` is requested, overlap the **entire parcel boundary** with exact `overlap.acres` and `overlap.share`)
+- **`near`**: nearest infrastructure, hazard, or market features within a radius, ordered by exact `distance_km`
 
 Every response includes explicit **`as_of` dates**, record IDs (`<layer>:<record id>`), a **`coverage`** object separating confirmed empty national layers from unmapped (`unknown`) or refunded (`not_covered` / `unavailable`) layers, and exact **`credits`** (`charged`, `refunded`).
 
@@ -165,7 +165,7 @@ cd python && python3 -m unittest discover -s tests -v
 
 > **Open the full MCP hub -> [`mcp-examples/README.md`](mcp-examples/README.md)**
 
-Korzy ships a hosted **Streamable HTTP MCP server** at `https://api.korzy.co/mcp` — no local binaries, API proxies, or GIS databases to maintain. Connect with OAuth (auto-creates a free 56-credit account) or a bearer token (`mcp:read` scope).
+Korzy ships a hosted **Streamable HTTP MCP server** at `https://api.korzy.co/mcp`: no local binaries, API proxies, or GIS databases to maintain. Connect with OAuth (auto-creates a free 56-credit account) or a bearer token (`mcp:read` scope).
 
 ### Connect in Seconds
 
