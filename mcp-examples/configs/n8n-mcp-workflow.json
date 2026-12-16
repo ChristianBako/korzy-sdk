@@ -1,0 +1,65 @@
+{
+  "name": "Korzy U.S. Site Screening Agent (MCP)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-chat",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are a U.S. land and infrastructure diligence analyst. Always call Korzy's list_layers first if unsure of layer IDs, inspect the coverage object before claiming a hazard is absent, and report the as_of date for every cited record."
+        }
+      },
+      "id": "ai-agent",
+      "name": "Site Diligence Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.8,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "sseEndpoint": "https://api.korzy.co/mcp",
+        "authentication": "bearerAuth",
+        "include": "all"
+      },
+      "id": "korzy-mcp-tool",
+      "name": "Korzy MCP Server",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1,
+      "position": [680, 520],
+      "notes": "Configure a Bearer Auth credential using your KORZY_API_KEY (with mcp:read scope) from https://app.korzy.co/account. Transport: Streamable HTTP at https://api.korzy.co/mcp."
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Site Diligence Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Korzy MCP Server": {
+      "ai_tool": [
+        [
+          {
+            "node": "Site Diligence Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "korzy": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.korzy.co/mcp",
+        "--header",
+        "Authorization: Bearer ${KORZY_API_KEY}"
+      ]
+    }
+  }
+}

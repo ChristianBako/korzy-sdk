@@ -1,0 +1,7 @@
+# Merge into ~/.hermes/config.yaml and restart Hermes.
+# Requires KORZY_API_KEY with the `mcp:read` scope (https://app.korzy.co/account).
+mcp_servers:
+  korzy:
+    url: "https://api.korzy.co/mcp"
+    headers:
+      Authorization: "Bearer ${KORZY_API_KEY}"

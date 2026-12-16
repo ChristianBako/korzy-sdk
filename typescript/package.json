@@ -1,0 +1,50 @@
+{
+  "name": "@korzy/sdk",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript SDK for the Korzy U.S. parcel, zoning, flood, utility, power grid, and infrastructure data API.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://korzy.co/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChristianBako/korzy-sdk.git",
+    "directory": "typescript"
+  },
+  "keywords": [
+    "korzy",
+    "parcel-data",
+    "property-data",
+    "zoning",
+    "flood-zone",
+    "gis",
+    "geospatial",
+    "real-estate-api",
+    "mcp"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "generate": "node ../scripts/generate.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

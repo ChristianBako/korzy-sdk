@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "korzy": {
+      "type": "http",
+      "url": "https://api.korzy.co/mcp",
+      "headers": {
+        "Authorization": "Bearer ${KORZY_API_KEY}"
+      }
+    }
+  }
+}

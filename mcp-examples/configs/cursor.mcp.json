@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "korzy": {
+      "url": "https://api.korzy.co/mcp"
+    }
+  }
+}

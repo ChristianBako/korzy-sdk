@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "korzy"
+version = "0.1.0"
+description = "Zero-dependency typed Python SDK for the Korzy U.S. parcel, zoning, flood, utility, power grid, and infrastructure data API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["korzy", "parcel-data", "property-data", "zoning", "flood-zone", "gis", "geospatial", "real-estate-api", "mcp"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://korzy.co/developers/"
+Documentation = "https://korzy.co/docs/"
+Repository = "https://github.com/ChristianBako/korzy-sdk"
+
+[tool.setuptools.packages.find]
+include = ["korzy*"]
